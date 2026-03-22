@@ -32,7 +32,6 @@ export interface Reservation {
   propertyId: string;
   propertyName: string;
   guestName: string;
-  guestCpf: string;
   guestPhone: string;
   guestEmail: string;
   checkIn: string;
@@ -48,9 +47,19 @@ export interface Reservation {
 
 export interface BookingForm {
   guestName: string;
-  guestCpf: string;
   guestPhone: string;
   guestEmail: string;
   paymentType: "full" | "partial";
   entryValue: number;
+}
+
+export interface UserAccount {
+  email: string;
+  name: string;
+  phone: string;
+  createdAt: string;
+}
+
+export interface UserSession {
+  email: string;
 }

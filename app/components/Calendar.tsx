@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { ReservedRange } from "@/app/types";
@@ -75,7 +75,7 @@ function MonthCalendar({
 
   return (
     <div>
-      <div className="text-center font-serif font-bold text-[#1B3A2D] mb-4 text-lg">
+      <div className="text-center font-serif font-bold text-[#1275E2] mb-4 text-lg">
         {getMonthName(month)} {year}
       </div>
       <div className="grid grid-cols-7 text-center gap-1">
@@ -178,12 +178,12 @@ export default function Calendar({ reservedDates, onRangeSelect, selectedStart, 
           <span className="text-gray-500">Reservado</span>
         </div>
         <div className="flex items-center gap-2">
-          <div className="w-3 h-3 rounded-full bg-[#964400]" />
+          <div className="w-3 h-3 rounded-full bg-[#74777F]" />
           <span className="text-gray-500">Selecionado</span>
         </div>
         <div className="flex items-center gap-2">
-          <div className="w-3 h-3 rounded-full bg-[#ffdbc9]" />
-          <span className="text-gray-500">Período</span>
+          <div className="w-3 h-3 rounded-full bg-[#E7ECF6]" />
+          <span className="text-gray-500">Periodo</span>
         </div>
       </div>
 
@@ -193,13 +193,13 @@ export default function Calendar({ reservedDates, onRangeSelect, selectedStart, 
           onClick={handlePrev}
           className="p-2 rounded-full hover:bg-gray-100 transition-colors"
         >
-          <span className="material-symbols-outlined text-[#1B3A2D]">chevron_left</span>
+          <span className="material-symbols-outlined text-[#1275E2]">chevron_left</span>
         </button>
         <button
           onClick={handleNext}
           className="p-2 rounded-full hover:bg-gray-100 transition-colors"
         >
-          <span className="material-symbols-outlined text-[#1B3A2D]">chevron_right</span>
+          <span className="material-symbols-outlined text-[#1275E2]">chevron_right</span>
         </button>
       </div>
 
@@ -235,9 +235,10 @@ export default function Calendar({ reservedDates, onRangeSelect, selectedStart, 
           onClick={() => onRangeSelect(null, null)}
           className="mt-4 text-xs text-gray-400 hover:text-red-400 transition-colors underline"
         >
-          Limpar seleção
+          Limpar selecao
         </button>
       )}
     </div>
   );
 }
+

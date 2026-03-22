@@ -4,7 +4,7 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
 export const metadata: Metadata = {
-  title: "ReservaFácil | Sua próxima escapada começa aqui",
+  title: "GestorNow | Sua próxima escapada começa aqui",
   description: "Plataforma premium de reserva de chácaras e casas de temporada com gestão integrada ao ERP.",
 };
 

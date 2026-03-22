@@ -1,4 +1,4 @@
-import type { Config } from "tailwindcss";
+﻿import type { Config } from "tailwindcss";
 
 const config: Config = {
   darkMode: "class",
@@ -11,22 +11,22 @@ const config: Config = {
     extend: {
       colors: {
         forest: {
-          DEFAULT: "#1B3A2D",
+          DEFAULT: "#1275E2",
           dark: "#0D1A14",
           light: "#2C5244",
         },
         gold: {
-          DEFAULT: "#C9A84C",
-          light: "#E2C47A",
+          DEFAULT: "#5F78A3",
+          light: "#748CB5",
           dark: "#A07830",
         },
         cream: {
-          DEFAULT: "#F5EDD6",
+          DEFAULT: "#FEFEFE",
           dark: "#EDE0C0",
         },
         primary: {
-          DEFAULT: "#005ab4",
-          container: "#0873df",
+          DEFAULT: "#1275E2",
+          container: "#1275E2",
           fixed: "#d6e3ff",
           "fixed-dim": "#aac7ff",
         },
@@ -36,9 +36,9 @@ const config: Config = {
           "on-container": "#405882",
         },
         tertiary: {
-          DEFAULT: "#964400",
+          DEFAULT: "#74777F",
           container: "#bd5700",
-          fixed: "#ffdbc9",
+          fixed: "#E7ECF6",
           "fixed-dim": "#ffb68c",
         },
         surface: {
@@ -84,9 +84,9 @@ const config: Config = {
         "3xl": "1.5rem",
       },
       boxShadow: {
-        card: "0 20px 40px rgba(27,58,45,0.06)",
-        "card-hover": "0 32px 56px rgba(27,58,45,0.12)",
-        modal: "0 40px 80px rgba(27,58,45,0.16)",
+        card: "0 20px 40px rgba(18,117,226,0.06)",
+        "card-hover": "0 32px 56px rgba(18,117,226,0.12)",
+        modal: "0 40px 80px rgba(18,117,226,0.16)",
       },
     },
   },
@@ -94,3 +94,4 @@ const config: Config = {
 };
 
 export default config;
+

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useState } from "react";
 
@@ -23,8 +23,8 @@ export default function Toast({ message, type = "success", duration = 4000, onCl
   if (!visible) return null;
 
   const colors = {
-    success: "bg-[#1B3A2D] text-white",
-    info: "bg-[#005ab4] text-white",
+    success: "bg-[#1275E2] text-white",
+    info: "bg-[#1275E2] text-white",
     error: "bg-red-600 text-white",
   };
 
@@ -36,7 +36,7 @@ export default function Toast({ message, type = "success", duration = 4000, onCl
 
   return (
     <div className={`fixed top-6 left-1/2 -translate-x-1/2 z-[9998] flex items-center gap-3 px-6 py-3.5 rounded-full shadow-xl animate-slide-down ${colors[type]}`}>
-      <span className="material-symbols-outlined text-[#C9A84C]"
+      <span className="material-symbols-outlined text-[#5F78A3]"
         style={{ fontVariationSettings: "'FILL' 1" }}>
         {icons[type]}
       </span>
@@ -47,3 +47,4 @@ export default function Toast({ message, type = "success", duration = 4000, onCl
     </div>
   );
 }
+

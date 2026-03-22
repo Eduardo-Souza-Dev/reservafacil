@@ -1,4 +1,4 @@
-# 🏡 ReservaFácil
+# 🏡 GestorNow
 
 Plataforma premium de reserva de chácaras e casas de temporada com gestão integrada ao ERP.
 
