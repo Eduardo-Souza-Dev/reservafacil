@@ -108,7 +108,7 @@ function ConfirmacaoContent() {
                     {accountCreated ? "Conta criada automaticamente" : "Acesso vinculado a sua conta"}
                   </p>
                   <p className="text-xs text-gray-500 leading-relaxed">
-                    Seu login foi associado ao e-mail {guestEmail}. Em "Minhas Reservas" voce acompanha os status da confirmacao.
+                    Seu login foi associado ao e-mail {guestEmail}. Em &quot;Minhas Reservas&quot; voce acompanha os status da confirmacao.
                   </p>
                 </div>
               </div>

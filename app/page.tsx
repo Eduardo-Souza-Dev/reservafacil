@@ -34,13 +34,6 @@ export default function HomePage() {
         </div>
 
         <div className="relative z-10 w-full max-w-5xl px-6 text-center">
-          <span className="inline-block text-[#5F78A3] text-xs font-bold uppercase tracking-[0.3em] mb-6 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
-            Curadoria premium de propriedades rurais
-          </span>
-          <h1 className="text-5xl md:text-7xl font-serif font-bold mb-8 tracking-tight text-white drop-shadow-xl leading-[1.1]">
-            Sua proxima escapada<br />comeca aqui
-          </h1>
-
           {/* Search Bar */}
           <div className="bg-white/95 backdrop-blur-xl p-4 md:p-5 rounded-2xl shadow-2xl flex flex-col md:flex-row gap-3 items-center">
             <div className="flex-1 w-full text-left">
